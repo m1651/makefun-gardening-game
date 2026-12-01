@@ -1,0 +1,29 @@
+/* Verdant Acres — page chrome around the canvas. The game itself is drawn
+   on the canvas; this only centres it and keeps the page quiet. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2e4a22;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  cursor: crosshair;
+  background: #7ec850;
+}
+.below {
+  color: #d8e8c0;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 10px 4px 0;
+}
